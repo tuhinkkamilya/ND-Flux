@@ -3768,16 +3768,16 @@ class IntegratedNitrogenModel:
         self.water_saturation = {'unsaturated': 0.4, 'saturated': 1.0}
         self.theta_s = 0.45
         self.depth_factor = 0.8
-        self.KIden = 0.15
+        self.KIden = 0.20
         self.KOnit = 0.8
         self.KCODden = 15.0
-        self.O2_sat_conc = 2.0
+        self.O2_sat_conc = 8.26
         self.k_La_unsaturated = 50.0
         self.k_La_pond = 100.0
         self.k_La_saturated = 1.0
         self.k_La_saturated_dry = 0.0
         self.k_La_flow_coeff = 2.5
-        self.k_cod_aero_d = 0.30
+        self.k_cod_aero_d = 0.26
 
         self.Km_nh4_uns = FIXED_KM_NH4_UNSATURATED
         self.Km_no3_uns = FIXED_KM_NO3_UNSATURATED
